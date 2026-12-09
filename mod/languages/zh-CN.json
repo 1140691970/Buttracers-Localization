@@ -1,0 +1,2442 @@
+{
+  "code": "zh-CN",
+  "language": "简体中文",
+  "steam": [
+    "schinese",
+    "chinese",
+    "zh-cn",
+    "zh_cn"
+  ],
+  "fontGroup": "sc",
+  "hud": {
+    "placeFormat": "第 {0} 名",
+    "posSuffixFormat": "名 / {0}",
+    "lapFormat": "第 {0} 圈",
+    "bestPrefix": "最佳 ",
+    "recPrefix": "   纪录 ",
+    "gasPrefix": "气量 ",
+    "guardingSuffix": "  ·  护体中",
+    "goText": "冲！",
+    "overtakesPrefix": "超车 ×",
+    "directHitsPrefix": "精准命中 ×",
+    "apocalypticFartsPrefix": "灭世大喷射 ×"
+  },
+  "entries": [
+    {
+      "key": "PLAY",
+      "value": "游玩"
+    },
+    {
+      "key": "SETTINGS",
+      "value": "设置"
+    },
+    {
+      "key": "SELECT",
+      "value": "选择"
+    },
+    {
+      "key": "BACK",
+      "value": "返回"
+    },
+    {
+      "key": "CHOOSE",
+      "value": "选择"
+    },
+    {
+      "key": "CONTINUE CUP",
+      "value": "继续杯赛"
+    },
+    {
+      "key": "{0} ({1}): race {2} of {3}, next up {4}.",
+      "value": "{0}（{1}）：第 {2}/{3} 场，下一站 {4}。"
+    },
+    {
+      "key": "QUICK RACE",
+      "value": "快速比赛"
+    },
+    {
+      "key": "One race. Any venue.",
+      "value": "单场开飙，赛道任选。"
+    },
+    {
+      "key": "CHAMPIONSHIP",
+      "value": "锦标赛"
+    },
+    {
+      "key": "Three cups. Points. Trophies.",
+      "value": "三大杯赛，抢分夺杯！"
+    },
+    {
+      "key": "TIME TRIAL",
+      "value": "计时赛"
+    },
+    {
+      "key": "Just you and the clock.",
+      "value": "只有你与秒表的孤勇对决。"
+    },
+    {
+      "key": "ONLINE",
+      "value": "联机对战"
+    },
+    {
+      "key": "Race friends, or anyone on Steam.",
+      "value": "约上好友，或匹配 Steam 路人开飙。"
+    },
+    {
+      "key": "Online races need Steam.",
+      "value": "联机模式需要登录 Steam。"
+    },
+    {
+      "key": "FULL SERVICE BAY",
+      "value": "翘臀精洗车间"
+    },
+    {
+      "key": "Wash it. Oil it. Dress it.",
+      "value": "洗香香、抹精油、换靓装！"
+    },
+    {
+      "key": "OPTIONS",
+      "value": "选项"
+    },
+    {
+      "key": "QUIT",
+      "value": "退出游戏"
+    },
+    {
+      "key": "Back to the real world.",
+      "value": "暂别赛场，回到现实。"
+    },
+    {
+      "key": "MAIN MENU",
+      "value": "主菜单"
+    },
+    {
+      "key": "LOADING",
+      "value": "加载中"
+    },
+    {
+      "key": "Loading…",
+      "value": "加载中…"
+    },
+    {
+      "key": "NEXT UP",
+      "value": "下一站"
+    },
+    {
+      "key": "CHOOSE VENUE",
+      "value": "选择赛道"
+    },
+    {
+      "key": "CHOOSE RACER",
+      "value": "选择车手"
+    },
+    {
+      "key": "LAPS",
+      "value": "圈数"
+    },
+    {
+      "key": "CLASS",
+      "value": "组别"
+    },
+    {
+      "key": "ITEMS",
+      "value": "道具"
+    },
+    {
+      "key": "RIVALS",
+      "value": "对手数量"
+    },
+    {
+      "key": "STANDARD ({0})",
+      "value": "标准（{0} 圈）"
+    },
+    {
+      "key": "{0} LAPS",
+      "value": "{0} 圈"
+    },
+    {
+      "key": "ON",
+      "value": "开启"
+    },
+    {
+      "key": "OFF",
+      "value": "关闭"
+    },
+    {
+      "key": "OUTDOOR",
+      "value": "室外"
+    },
+    {
+      "key": "INDOOR",
+      "value": "室内"
+    },
+    {
+      "key": "SHORTCUT",
+      "value": "有捷径"
+    },
+    {
+      "key": "BIG JUMP",
+      "value": "大飞跃"
+    },
+    {
+      "key": "TUNNEL",
+      "value": "隧道"
+    },
+    {
+      "key": "BOOST PADS",
+      "value": "加速带"
+    },
+    {
+      "key": "PERSONAL BEST",
+      "value": "个人最佳"
+    },
+    {
+      "key": "BEST LAP",
+      "value": "最快单圈"
+    },
+    {
+      "key": "NO TIME YET",
+      "value": "暂无成绩"
+    },
+    {
+      "key": "Set one to earn a medal.",
+      "value": "跑完一圈即可争夺奖牌。"
+    },
+    {
+      "key": "VENUE",
+      "value": "赛道"
+    },
+    {
+      "key": "THE GRAND CHEEK PRIX",
+      "value": "翘臀大奖赛"
+    },
+    {
+      "key": "Where legends are made, one cheek at a time.",
+      "value": "传奇从每一寸翘臀的颠簸开始。"
+    },
+    {
+      "key": "PORCELAIN PALACE",
+      "value": "瓷砖卫浴宫殿"
+    },
+    {
+      "key": "A royal flush of a race.",
+      "value": "冲水级的皇家豪华赛道。"
+    },
+    {
+      "key": "CORPORATE REAR-END",
+      "value": "摸鱼办公室"
+    },
+    {
+      "key": "Synergise your cheeks.",
+      "value": "打工人翘臀协同作战！"
+    },
+    {
+      "key": "FOOD COURT FRENZY",
+      "value": "美食广场大乱斗"
+    },
+    {
+      "key": "All you can eat. All you can beat.",
+      "value": "自助吃到饱，飙车飙到爽！"
+    },
+    {
+      "key": "ALPINE ASSCENT",
+      "value": "雪山大冒险"
+    },
+    {
+      "key": "Cold cheeks, hot laps.",
+      "value": "屁屁冻得冰冰凉，圈速飙得火辣辣。"
+    },
+    {
+      "key": "NEON CHEEK CITY",
+      "value": "霓虹不夜城"
+    },
+    {
+      "key": "The city never sleeps. Neither do your cheeks.",
+      "value": "霓虹彻夜不眠，你的翘臀也不歇脚。"
+    },
+    {
+      "key": "CHOOSE CUP",
+      "value": "选择杯赛"
+    },
+    {
+      "key": "CHEEK CUP",
+      "value": "翘臀杯"
+    },
+    {
+      "key": "GAS CUP",
+      "value": "喷气杯"
+    },
+    {
+      "key": "GOLDEN CUP",
+      "value": "黄金杯"
+    },
+    {
+      "key": "Podium in the Cheek Cup and the Gas Cup to unlock.",
+      "value": "在翘臀杯与喷气杯登上领奖台即可解锁。"
+    },
+    {
+      "key": "SOFT",
+      "value": "轻松级"
+    },
+    {
+      "key": "Relaxed rivals.",
+      "value": "佛系对手，快乐兜风。"
+    },
+    {
+      "key": "FIRM",
+      "value": "标准级"
+    },
+    {
+      "key": "Proper racing.",
+      "value": "真刀真枪，正经飙车。"
+    },
+    {
+      "key": "STEEL",
+      "value": "硬核级"
+    },
+    {
+      "key": "No mercy.",
+      "value": "毫无仁慈，魔鬼对抗！"
+    },
+    {
+      "key": "LOCKED",
+      "value": "未解锁"
+    },
+    {
+      "key": "NOT RACED YET",
+      "value": "尚未参赛"
+    },
+    {
+      "key": "BEST: {0}",
+      "value": "最佳成绩：{0}"
+    },
+    {
+      "key": "WINNER",
+      "value": "冠军"
+    },
+    {
+      "key": "IN PROGRESS · RACE {0}",
+      "value": "进行中 · 第 {0} 场"
+    },
+    {
+      "key": "ABANDON THE CUP IN PROGRESS?",
+      "value": "要放弃当前杯赛吗？"
+    },
+    {
+      "key": "Your {0} run ({1}), {2} of {3} races in, will be lost.",
+      "value": "你当前的 {0}（{1}）进度（已完成 {2}/{3} 场）将会清空。"
+    },
+    {
+      "key": "ABANDON",
+      "value": "放弃进度"
+    },
+    {
+      "key": "KEEP IT",
+      "value": "继续保留"
+    },
+    {
+      "key": "{0} TROPHY",
+      "value": "{0}奖杯"
+    },
+    {
+      "key": "FIRST TIME COMPLETED",
+      "value": "首次通关奖励"
+    },
+    {
+      "key": "CHOOSE YOUR BUTT",
+      "value": "挑选你的翘臀车手"
+    },
+    {
+      "key": "READY",
+      "value": "已就绪"
+    },
+    {
+      "key": "NOT READY",
+      "value": "未就绪"
+    },
+    {
+      "key": "ASSISTS",
+      "value": "辅助开关"
+    },
+    {
+      "key": "PLAYER {0}",
+      "value": "玩家 {0}"
+    },
+    {
+      "key": "PRESS",
+      "value": "按下"
+    },
+    {
+      "key": "OR",
+      "value": "或"
+    },
+    {
+      "key": "TO JOIN",
+      "value": "加入游戏"
+    },
+    {
+      "key": "SMART STEERING",
+      "value": "智能转向"
+    },
+    {
+      "key": "AUTO-ACCELERATE",
+      "value": "自动加速"
+    },
+    {
+      "key": "SMART STEERING + AUTO-ACCELERATE",
+      "value": "智能转向 + 自动加速"
+    },
+    {
+      "key": "ACCELERATION",
+      "value": "加速"
+    },
+    {
+      "key": "TOP SPEED",
+      "value": "极速"
+    },
+    {
+      "key": "GRIP",
+      "value": "抓地"
+    },
+    {
+      "key": "WEIGHT",
+      "value": "重量"
+    },
+    {
+      "key": "GAS",
+      "value": "气量"
+    },
+    {
+      "key": "WOBBLE",
+      "value": "Q弹度"
+    },
+    {
+      "key": "AI RACER",
+      "value": "电脑车手"
+    },
+    {
+      "key": "YOUR BUTT",
+      "value": "你的车手"
+    },
+    {
+      "key": "GLUTEUS MAXIMUS",
+      "value": "臀大肌战神"
+    },
+    {
+      "key": "ATHLETIC",
+      "value": "运动健将"
+    },
+    {
+      "key": "Balanced all-rounder",
+      "value": "六边形全能战士"
+    },
+    {
+      "key": "BUNS OF STEEL",
+      "value": "钢铁翘臀"
+    },
+    {
+      "key": "MUSCLE BUTT",
+      "value": "肌肉猛臀"
+    },
+    {
+      "key": "Explosive acceleration, hits hard",
+      "value": "起步爆炸猛，撞人超带劲"
+    },
+    {
+      "key": "MOUNT RUMPMORE",
+      "value": "泰山巨臀"
+    },
+    {
+      "key": "HEAVYWEIGHT",
+      "value": "重量级巨无霸"
+    },
+    {
+      "key": "Immovable mass, devastating impacts",
+      "value": "稳如泰山，碰撞碾压一切"
+    },
+    {
+      "key": "SIR SAGSALOT",
+      "value": "松弛爵士"
+    },
+    {
+      "key": "OLD TIMER",
+      "value": "复古老炮"
+    },
+    {
+      "key": "Glued to the road, wobbles magnificently",
+      "value": "贴地稳如老狗，晃起来贼优雅"
+    },
+    {
+      "key": "SLIM PICKINGS",
+      "value": "闪电瘦竹竿"
+    },
+    {
+      "key": "SKINNY",
+      "value": "骨感纤细"
+    },
+    {
+      "key": "Lightning off the line, easily bullied",
+      "value": "起步像闪电，就是容易被撞飞"
+    },
+    {
+      "key": "BOUNCE CASTLE",
+      "value": "弹跳城堡"
+    },
+    {
+      "key": "BUBBLE BUTT",
+      "value": "Q弹泡泡臀"
+    },
+    {
+      "key": "Extreme bounce, master of the air",
+      "value": "弹跳拉满，空中特技之王"
+    },
+    {
+      "key": "THE CHEEKAH",
+      "value": "极速猎豹"
+    },
+    {
+      "key": "SPRINTER",
+      "value": "短跑飞人"
+    },
+    {
+      "key": "Highest top speed, a handful in the corners",
+      "value": "极限尾速第一，过弯全靠信仰"
+    },
+    {
+      "key": "THE HINDENBUTT",
+      "value": "兴登堡气艇"
+    },
+    {
+      "key": "GAS GIANT",
+      "value": "喷气巨无霸"
+    },
+    {
+      "key": "Colossal GAS tank, monstrous turbos",
+      "value": "超大噗气储罐，涡轮喷到飞起"
+    },
+    {
+      "key": "AUDIO",
+      "value": "音频"
+    },
+    {
+      "key": "DISPLAY",
+      "value": "画面"
+    },
+    {
+      "key": "CONTROLS",
+      "value": "控制"
+    },
+    {
+      "key": "GAME",
+      "value": "游戏"
+    },
+    {
+      "key": "HOW TO RACE",
+      "value": "新手教程"
+    },
+    {
+      "key": "TAB",
+      "value": "切换标签"
+    },
+    {
+      "key": "CHANGE",
+      "value": "调整"
+    },
+    {
+      "key": "MASTER",
+      "value": "主音量"
+    },
+    {
+      "key": "MUSIC",
+      "value": "音乐"
+    },
+    {
+      "key": "SOUND EFFECTS",
+      "value": "音效"
+    },
+    {
+      "key": "Slaps, farts, impacts and items.",
+      "value": "拍拍、喷气、碰撞和道具声。"
+    },
+    {
+      "key": "AMBIENCE",
+      "value": "环境音"
+    },
+    {
+      "key": "Crowds and the sound of each venue.",
+      "value": "观众欢呼与各赛道现场氛围声。"
+    },
+    {
+      "key": "INTERFACE",
+      "value": "界面音效"
+    },
+    {
+      "key": "Menu clicks and coin ticks.",
+      "value": "菜单按键与臀币叮当声。"
+    },
+    {
+      "key": "LOW",
+      "value": "低"
+    },
+    {
+      "key": "MEDIUM",
+      "value": "中"
+    },
+    {
+      "key": "HIGH",
+      "value": "高"
+    },
+    {
+      "key": "ULTRA",
+      "value": "超高"
+    },
+    {
+      "key": "STEAM DECK",
+      "value": "Steam Deck 预设"
+    },
+    {
+      "key": "QUALITY",
+      "value": "画质预设"
+    },
+    {
+      "key": "DISPLAY MODE",
+      "value": "显示模式"
+    },
+    {
+      "key": "FULLSCREEN",
+      "value": "全屏"
+    },
+    {
+      "key": "WINDOWED",
+      "value": "窗口化"
+    },
+    {
+      "key": "RESOLUTION",
+      "value": "分辨率"
+    },
+    {
+      "key": "VSYNC",
+      "value": "垂直同步"
+    },
+    {
+      "key": "FRAME LIMIT",
+      "value": "帧率上限"
+    },
+    {
+      "key": "UNLIMITED",
+      "value": "无限制"
+    },
+    {
+      "key": "SET BY VSYNC",
+      "value": "跟随垂直同步"
+    },
+    {
+      "key": "RENDER SCALE",
+      "value": "渲染分辨率比例"
+    },
+    {
+      "key": "INTERFACE SIZE",
+      "value": "界面缩放"
+    },
+    {
+      "key": "KEEP THESE DISPLAY SETTINGS?",
+      "value": "是否保留当前显示设置？"
+    },
+    {
+      "key": "Reverting in {0} seconds.",
+      "value": "{0} 秒后自动恢复原设置。"
+    },
+    {
+      "key": "KEEP",
+      "value": "保留"
+    },
+    {
+      "key": "REVERT",
+      "value": "恢复"
+    },
+    {
+      "key": "VIBRATION",
+      "value": "手柄震动"
+    },
+    {
+      "key": "STEAM CONTROLLER LAYOUT",
+      "value": "Steam 手柄布局"
+    },
+    {
+      "key": "RESET TO DEFAULTS",
+      "value": "恢复默认按键"
+    },
+    {
+      "key": "KEYBOARD",
+      "value": "键盘"
+    },
+    {
+      "key": "CONTROLLER",
+      "value": "手柄"
+    },
+    {
+      "key": "PRESS A KEY",
+      "value": "请按下一个键"
+    },
+    {
+      "key": "PRESS A BUTTON",
+      "value": "请按下手柄按键"
+    },
+    {
+      "key": "ESC TO CANCEL",
+      "value": "按 ESC 取消"
+    },
+    {
+      "key": "MENU / START TO CANCEL",
+      "value": "按菜单键 / Start 取消"
+    },
+    {
+      "key": "The left stick always steers.",
+      "value": "左摇杆始终用于控制方向。"
+    },
+    {
+      "key": "ACCELERATE",
+      "value": "加速"
+    },
+    {
+      "key": "BRAKE / REVERSE",
+      "value": "刹车 / 倒车"
+    },
+    {
+      "key": "STEER LEFT",
+      "value": "向左转向"
+    },
+    {
+      "key": "STEER RIGHT",
+      "value": "向右转向"
+    },
+    {
+      "key": "SLAP LEFT CHEEK",
+      "value": "拍拍左瓣"
+    },
+    {
+      "key": "SLAP RIGHT CHEEK",
+      "value": "拍拍右瓣"
+    },
+    {
+      "key": "DRIFT",
+      "value": "漂移"
+    },
+    {
+      "key": "FART TURBO",
+      "value": "噗噗喷气加速"
+    },
+    {
+      "key": "AIR TRICK",
+      "value": "空中特技"
+    },
+    {
+      "key": "USE ITEM",
+      "value": "使用道具"
+    },
+    {
+      "key": "LOOK BACK",
+      "value": "向后看"
+    },
+    {
+      "key": "PAUSE",
+      "value": "暂停"
+    },
+    {
+      "key": "LANGUAGE",
+      "value": "语言"
+    },
+    {
+      "key": "SPEED UNITS",
+      "value": "速度单位"
+    },
+    {
+      "key": "CAMERA SHAKE",
+      "value": "镜头震动"
+    },
+    {
+      "key": "Keeps your butt on the road.",
+      "value": "帮你把翘臀稳稳留在赛道上。"
+    },
+    {
+      "key": "REDUCE FLASHING",
+      "value": "减弱闪烁"
+    },
+    {
+      "key": "Softens hit flashes and other bright bursts.",
+      "value": "柔和受击闪光及其他强光特效。"
+    },
+    {
+      "key": "YOUR BEST",
+      "value": "个人最佳"
+    },
+    {
+      "key": "FASTEST FRIEND",
+      "value": "好友最快"
+    },
+    {
+      "key": "WORLD RECORD",
+      "value": "世界纪录"
+    },
+    {
+      "key": "TIME TRIAL GHOST",
+      "value": "计时赛幽灵车"
+    },
+    {
+      "key": "Friends' and record ghosts come from the Steam leaderboard.",
+      "value": "好友和世界纪录幽灵数据来自 Steam 排行榜。"
+    },
+    {
+      "key": "SLAP",
+      "value": "拍拍加速"
+    },
+    {
+      "key": "Slap either cheek whenever you like. It does nothing for your speed. It just feels right.",
+      "value": "随时随地轻拍左右两边。对速度毫无卵用，但手感莫名上头！"
+    },
+    {
+      "key": "FART",
+      "value": "噗噗喷气"
+    },
+    {
+      "key": "Hold to burn GAS. A tap is THE TOOT, keep holding for THE BLAST, and on a full meter hold on for THE APOCALYPTIC FART.",
+      "value": "长按消耗气量喷气。轻点触发【轻噗一声】，长按放出【劲爆喷射】，满气长按憋出终极【灭世大喷射】！"
+    },
+    {
+      "key": "Press to hop, lean into the corner before you land, and hold. Steer in to charge faster; let go for the boost.",
+      "value": "按下小跳并在落地前压弯按住漂移。向弯心打方向可加速蓄力，松手瞬间爆发提速！"
+    },
+    {
+      "key": "TRICK",
+      "value": "空中特技"
+    },
+    {
+      "key": "Press it as you leave a ramp to flip, and steer for a barrel roll. Every trick pays GAS and a burst of speed.",
+      "value": "飞离跳台时按下翻跟头，搭配方向键可桶滚。每次特技都会补充气量并获得小段加速！"
+    },
+    {
+      "key": "Burst the butt piñatas over the track to win an item. Hold brake as you use it to throw it behind you.",
+      "value": "撞破赛道上的翘臀皮纳塔礼盒获取道具。按住刹车键使用即可向后投掷！"
+    },
+    {
+      "key": "PERFECT START",
+      "value": "完美起步"
+    },
+    {
+      "key": "Hit accelerate as the 2 lights up. Later launches less; earlier and you burn out on the line.",
+      "value": "倒计时亮起「2」时立刻踩油门！晚了慢半拍，早了原地烧胎冒烟。"
+    },
+    {
+      "key": "HOST A RACE",
+      "value": "创建房间"
+    },
+    {
+      "key": "FIND GAMES",
+      "value": "搜索房间"
+    },
+    {
+      "key": "REFRESH",
+      "value": "刷新"
+    },
+    {
+      "key": "LOBBY",
+      "value": "房间大厅"
+    },
+    {
+      "key": "FRIENDS ONLY",
+      "value": "仅限好友"
+    },
+    {
+      "key": "PUBLIC",
+      "value": "公开房间"
+    },
+    {
+      "key": "HOST",
+      "value": "房主"
+    },
+    {
+      "key": "PICKING",
+      "value": "选人中"
+    },
+    {
+      "key": "INVITE FRIENDS",
+      "value": "邀请好友"
+    },
+    {
+      "key": "START RACE",
+      "value": "开始比赛"
+    },
+    {
+      "key": "LEAVE",
+      "value": "离开房间"
+    },
+    {
+      "key": "The host starts the race.",
+      "value": "等待房主发车。"
+    },
+    {
+      "key": "Waiting for everyone to be ready.",
+      "value": "等待全员准备就绪。"
+    },
+    {
+      "key": "Everyone's ready.",
+      "value": "全员准备完毕！"
+    },
+    {
+      "key": "NO PUBLIC GAMES",
+      "value": "暂无公开房间"
+    },
+    {
+      "key": "SEARCHING...",
+      "value": "正在搜索房间..."
+    },
+    {
+      "key": "Joining...",
+      "value": "正在加入..."
+    },
+    {
+      "key": "Friends join through your invite or your Steam friends list.",
+      "value": "好友可通过你的邀请或 Steam 好友列表直接加入。"
+    },
+    {
+      "key": "LEADERBOARD",
+      "value": "排行榜"
+    },
+    {
+      "key": "GLOBAL",
+      "value": "全球榜"
+    },
+    {
+      "key": "FRIENDS",
+      "value": "好友榜"
+    },
+    {
+      "key": "AROUND ME",
+      "value": "我附近"
+    },
+    {
+      "key": "Leaderboards need Steam.",
+      "value": "查看排行榜需要登录 Steam。"
+    },
+    {
+      "key": "No times yet.",
+      "value": "暂无成绩记录。"
+    },
+    {
+      "key": "No friends on this board yet.",
+      "value": "暂无好友上榜。"
+    },
+    {
+      "key": "PAUSED",
+      "value": "已暂停"
+    },
+    {
+      "key": "PAUSED · P{0}",
+      "value": "已暂停 · P{0}"
+    },
+    {
+      "key": "RESUME",
+      "value": "继续比赛"
+    },
+    {
+      "key": "RESTART",
+      "value": "重新开始"
+    },
+    {
+      "key": "LEAVE RACE",
+      "value": "退出比赛"
+    },
+    {
+      "key": "QUIT TO MENU",
+      "value": "返回主菜单"
+    },
+    {
+      "key": "PLAYER {0} CONTROLLER DISCONNECTED",
+      "value": "玩家 {0} 手柄已断开连接"
+    },
+    {
+      "key": "Reconnect it, or press a button on another controller.",
+      "value": "请重新连接手柄，或按其他手柄上的任意键接管。"
+    },
+    {
+      "key": "GO",
+      "value": "冲！"
+    },
+    {
+      "key": "FINAL LAP",
+      "value": "最后一圈！"
+    },
+    {
+      "key": "WRONG WAY",
+      "value": "逆行了！"
+    },
+    {
+      "key": "THE TOOT",
+      "value": "轻噗一声"
+    },
+    {
+      "key": "THE BLAST",
+      "value": "劲爆喷射"
+    },
+    {
+      "key": "THE APOCALYPTIC FART",
+      "value": "灭世大喷射"
+    },
+    {
+      "key": "MAXIMUM GAS",
+      "value": "气量全满！"
+    },
+    {
+      "key": "TOOT",
+      "value": "轻噗"
+    },
+    {
+      "key": "BLAST",
+      "value": "喷射"
+    },
+    {
+      "key": "APOCALYPSE",
+      "value": "灭世"
+    },
+    {
+      "key": "LEADER",
+      "value": "领跑者"
+    },
+    {
+      "key": "RACE LEADER",
+      "value": "当前领跑"
+    },
+    {
+      "key": "GUARDING",
+      "value": "护体中"
+    },
+    {
+      "key": "GHOST · YOUR BEST",
+      "value": "幽灵车 · 个人最佳"
+    },
+    {
+      "key": "GHOST · {0}",
+      "value": "幽灵车 · {0}"
+    },
+    {
+      "key": "POS",
+      "value": "名次"
+    },
+    {
+      "key": "RACER",
+      "value": "车手"
+    },
+    {
+      "key": "TIME",
+      "value": "用时"
+    },
+    {
+      "key": "PTS",
+      "value": "积分"
+    },
+    {
+      "key": "THIS RACE",
+      "value": "本场"
+    },
+    {
+      "key": "POINTS",
+      "value": "总分"
+    },
+    {
+      "key": "STANDINGS",
+      "value": "积分榜"
+    },
+    {
+      "key": "FINAL STANDINGS",
+      "value": "最终积分榜"
+    },
+    {
+      "key": "STANDINGS AFTER RACE {0}",
+      "value": "第 {0} 场后积分榜"
+    },
+    {
+      "key": "{0} · RACE {1} OF {2}",
+      "value": "{0} · 第 {1}/{2} 场"
+    },
+    {
+      "key": "PLAYER {0} TAKES IT",
+      "value": "玩家 {0} 夺得冠军！"
+    },
+    {
+      "key": "YOU FINISHED {0}",
+      "value": "你获得了第 {0} 名"
+    },
+    {
+      "key": "RACE WINNER",
+      "value": "本场冠军"
+    },
+    {
+      "key": "FINISHED {0}",
+      "value": "完赛排名 {0}"
+    },
+    {
+      "key": "{0} PLACE",
+      "value": "第 {0} 名"
+    },
+    {
+      "key": "THE PODIUM",
+      "value": "荣耀领奖台"
+    },
+    {
+      "key": "TROPHY CEREMONY",
+      "value": "颁奖典礼"
+    },
+    {
+      "key": "PODIUM",
+      "value": "前往领奖台"
+    },
+    {
+      "key": "CHEEK COINS",
+      "value": "臀币奖励"
+    },
+    {
+      "key": "CHEEK COINS · P{0}",
+      "value": "臀币奖励 · P{0}"
+    },
+    {
+      "key": "TROPHY PAYOUT",
+      "value": "奖杯奖金"
+    },
+    {
+      "key": "TOTAL",
+      "value": "总计"
+    },
+    {
+      "key": "RACE AGAIN",
+      "value": "再来一局"
+    },
+    {
+      "key": "NEW RACE",
+      "value": "新比赛"
+    },
+    {
+      "key": "BACK TO LOBBY",
+      "value": "返回大厅"
+    },
+    {
+      "key": "NEXT RACE",
+      "value": "下一场比赛"
+    },
+    {
+      "key": "TIME TRIAL COMPLETE",
+      "value": "计时赛完成！"
+    },
+    {
+      "key": "NEW PERSONAL BEST",
+      "value": "刷新个人纪录！"
+    },
+    {
+      "key": "YOUR FIRST TIME HERE",
+      "value": "本赛道首次完赛！"
+    },
+    {
+      "key": "{0} OFF YOUR BEST",
+      "value": "距个人最佳差 {0}"
+    },
+    {
+      "key": "{0} FASTER THAN YOUR PREVIOUS BEST",
+      "value": "比原纪录快了 {0}！"
+    },
+    {
+      "key": "BRONZE NEEDS {0}",
+      "value": "铜牌目标 {0}"
+    },
+    {
+      "key": "BRONZE MEDAL",
+      "value": "铜牌"
+    },
+    {
+      "key": "SILVER MEDAL",
+      "value": "银牌"
+    },
+    {
+      "key": "GOLD MEDAL",
+      "value": "金牌"
+    },
+    {
+      "key": "MEDALS NEED THE FULL {0} LAPS",
+      "value": "跑满 {0} 圈方可评定奖牌"
+    },
+    {
+      "key": "LAP {0}",
+      "value": "第 {0} 圈"
+    },
+    {
+      "key": "TRY AGAIN",
+      "value": "再试一次"
+    },
+    {
+      "key": "SHOWROOM FRESH +15%",
+      "value": "展厅级焕新 +15%"
+    },
+    {
+      "key": "OVERTAKES ×",
+      "value": "超车 ×"
+    },
+    {
+      "key": "DIRECT HITS ×",
+      "value": "精准命中 ×"
+    },
+    {
+      "key": "APOCALYPTIC FARTS ×",
+      "value": "灭世大喷射 ×"
+    },
+    {
+      "key": "NEW LAP RECORD",
+      "value": "刷新最快单圈"
+    },
+    {
+      "key": "FIRST FINISH HERE",
+      "value": "本赛道首次完赛"
+    },
+    {
+      "key": "FIRST TIME TRIAL HERE",
+      "value": "本赛道首次计时完赛"
+    },
+    {
+      "key": "PLUNGER MISSILE",
+      "value": "搋子跟踪导弹"
+    },
+    {
+      "key": "WHOOPEE CUSHION",
+      "value": "整蛊放屁垫"
+    },
+    {
+      "key": "BAKED BEANS",
+      "value": "灵魂烤豆罐头"
+    },
+    {
+      "key": "SKIDMARK",
+      "value": "刹车印陷阱"
+    },
+    {
+      "key": "GOLDEN CHEEKS",
+      "value": "无敌黄金翘臀"
+    },
+    {
+      "key": "TOILET PAPER TORNADO",
+      "value": "卷纸龙卷风"
+    },
+    {
+      "key": "BIDET BLAST",
+      "value": "高压水柱喷射"
+    },
+    {
+      "key": "FART IN A JAR",
+      "value": "罐装浓香噗气"
+    },
+    {
+      "key": "CLEAN",
+      "value": "洁净度"
+    },
+    {
+      "key": "SHINE",
+      "value": "光泽度"
+    },
+    {
+      "key": "MOOD",
+      "value": "愉悦值"
+    },
+    {
+      "key": "SPONGE",
+      "value": "搓澡海绵"
+    },
+    {
+      "key": "HOSE",
+      "value": "高压水枪"
+    },
+    {
+      "key": "OIL",
+      "value": "亮泽精油"
+    },
+    {
+      "key": "CARESS",
+      "value": "温柔抚摸"
+    },
+    {
+      "key": "USE",
+      "value": "使用"
+    },
+    {
+      "key": "ORBIT",
+      "value": "旋转视角"
+    },
+    {
+      "key": "TOOL",
+      "value": "切换工具"
+    },
+    {
+      "key": "WARDROBE",
+      "value": "衣橱换装"
+    },
+    {
+      "key": "EQUIP",
+      "value": "装备"
+    },
+    {
+      "key": "BUY",
+      "value": "购买"
+    },
+    {
+      "key": "CANCEL",
+      "value": "取消"
+    },
+    {
+      "key": "CATEGORY",
+      "value": "切换分类"
+    },
+    {
+      "key": "OTHER CHEEK",
+      "value": "换一边"
+    },
+    {
+      "key": "NEXT SHELF",
+      "value": "下一排"
+    },
+    {
+      "key": "DONE",
+      "value": "完成"
+    },
+    {
+      "key": "BUY {0}?",
+      "value": "购买「{0}」？"
+    },
+    {
+      "key": "{0} Cheek Coins.",
+      "value": "需要 {0} 臀币。"
+    },
+    {
+      "key": "Not enough Cheek Coins.",
+      "value": "臀币不够啦！"
+    },
+    {
+      "key": "OWNED",
+      "value": "已拥有"
+    },
+    {
+      "key": "EQUIPPED",
+      "value": "已装备"
+    },
+    {
+      "key": "ON THE PLINTH",
+      "value": "展示台上"
+    },
+    {
+      "key": "On the plinth.",
+      "value": "已在展示台上。"
+    },
+    {
+      "key": "Equipped.",
+      "value": "已穿戴。"
+    },
+    {
+      "key": "Owned.",
+      "value": "已拥有。"
+    },
+    {
+      "key": "Finish the Golden Cup.",
+      "value": "完成黄金杯即可解锁。"
+    },
+    {
+      "key": "Finish the Gas Cup.",
+      "value": "完成喷气杯即可解锁。"
+    },
+    {
+      "key": "Finish the Cheek Cup.",
+      "value": "完成翘臀杯即可解锁。"
+    },
+    {
+      "key": "Locked.",
+      "value": "尚未解锁。"
+    },
+    {
+      "key": "SHOWROOM FRESH",
+      "value": "展厅级焕新！"
+    },
+    {
+      "key": "+15% Cheek Coins next race.",
+      "value": "下场比赛臀币收益 +15%！"
+    },
+    {
+      "key": "DAILY SERVICE",
+      "value": "每日全套护理"
+    },
+    {
+      "key": "Today's full service.",
+      "value": "今日份洗护保养打卡完成！"
+    },
+    {
+      "key": "SPA DAY",
+      "value": "顶级水疗日"
+    },
+    {
+      "key": "Clean, oiled, blissed out.",
+      "value": "洗白白、抹香油，舒服到起飞。"
+    },
+    {
+      "key": "DRUM SOLO",
+      "value": "翘臀鼓手独奏"
+    },
+    {
+      "key": "Eight slaps on the beat.",
+      "value": "踩准节拍连拍八下！"
+    },
+    {
+      "key": "SLOW JAM",
+      "value": "温柔慢摇"
+    },
+    {
+      "key": "Ten slow seconds.",
+      "value": "舒缓抚摸满十秒。"
+    },
+    {
+      "key": "SQUEAKY CLEAN",
+      "value": "焕然一新"
+    },
+    {
+      "key": "Filthy to spotless.",
+      "value": "从灰头土脸洗到一尘不染！"
+    },
+    {
+      "key": "GREASE MONKEY",
+      "value": "先油后洗小调皮"
+    },
+    {
+      "key": "Oil goes on after the wash.",
+      "value": "记住哦，精油得洗完澡再抹！"
+    },
+    {
+      "key": "STANDING OVATION",
+      "value": "全场起立鼓掌"
+    },
+    {
+      "key": "It's clapping for you.",
+      "value": "它都感动得自己鼓起掌来了！"
+    },
+    {
+      "key": "CUT",
+      "value": "裤型剪裁"
+    },
+    {
+      "key": "FABRIC",
+      "value": "面料花纹"
+    },
+    {
+      "key": "FLAG",
+      "value": "旗帜涂装"
+    },
+    {
+      "key": "COLOUR",
+      "value": "主色调"
+    },
+    {
+      "key": "BAND",
+      "value": "腰带颜色"
+    },
+    {
+      "key": "TATTOO",
+      "value": "个性贴花"
+    },
+    {
+      "key": "NUMBER",
+      "value": "赛号"
+    },
+    {
+      "key": "SADDLE",
+      "value": "坐垫"
+    },
+    {
+      "key": "TOPPER",
+      "value": "顶部装饰"
+    },
+    {
+      "key": "CLASSY & FABULOUS",
+      "value": "优雅名媛范"
+    },
+    {
+      "key": "TRASHY & GLORIOUS",
+      "value": "土酷狂欢派"
+    },
+    {
+      "key": "PATRIOTIC & CEREMONIAL",
+      "value": "庆典仪仗风"
+    },
+    {
+      "key": "CURSED",
+      "value": "沙雕鬼畜风"
+    },
+    {
+      "key": "MOTORSPORT ENGINEERING",
+      "value": "硬核赛车改件"
+    },
+    {
+      "key": "LEGENDARY",
+      "value": "传说级珍藏"
+    },
+    {
+      "key": "WHITE",
+      "value": "纯白"
+    },
+    {
+      "key": "BLACK",
+      "value": "曜黑"
+    },
+    {
+      "key": "RED",
+      "value": "烈焰红"
+    },
+    {
+      "key": "ORANGE",
+      "value": "活力橙"
+    },
+    {
+      "key": "YELLOW",
+      "value": "亮黄"
+    },
+    {
+      "key": "LIME",
+      "value": "荧光绿"
+    },
+    {
+      "key": "GREEN",
+      "value": "翠绿"
+    },
+    {
+      "key": "TEAL",
+      "value": "青蓝"
+    },
+    {
+      "key": "BLUE",
+      "value": "宝蓝"
+    },
+    {
+      "key": "NAVY",
+      "value": "深海蓝"
+    },
+    {
+      "key": "PURPLE",
+      "value": "魅紫"
+    },
+    {
+      "key": "PINK",
+      "value": "甜粉"
+    },
+    {
+      "key": "PLAIN",
+      "value": "纯色基础"
+    },
+    {
+      "key": "TEAM",
+      "value": "车队配色"
+    },
+    {
+      "key": "NONE",
+      "value": "无"
+    },
+    {
+      "key": "STOCK",
+      "value": "原厂标配"
+    },
+    {
+      "key": "BRIEFS",
+      "value": "经典三角裤"
+    },
+    {
+      "key": "BOXERS",
+      "value": "宽松平角裤"
+    },
+    {
+      "key": "RACING TRUNKS",
+      "value": "竞速运动裤"
+    },
+    {
+      "key": "BIKINI",
+      "value": "清凉比基尼"
+    },
+    {
+      "key": "THONG",
+      "value": "极简窄带裤"
+    },
+    {
+      "key": "COMMANDO",
+      "value": "真空上阵"
+    },
+    {
+      "key": "WHITE COTTON",
+      "value": "纯白纯棉"
+    },
+    {
+      "key": "BLACK SILK",
+      "value": "暗夜真丝"
+    },
+    {
+      "key": "POLKA DOTS",
+      "value": "波点潮流"
+    },
+    {
+      "key": "STARS",
+      "value": "星光闪耀"
+    },
+    {
+      "key": "HEARTS",
+      "value": "甜心桃心"
+    },
+    {
+      "key": "RED SATIN",
+      "value": "红绸缎面"
+    },
+    {
+      "key": "CAMO",
+      "value": "战术迷彩"
+    },
+    {
+      "key": "TARTAN",
+      "value": "苏格兰格纹"
+    },
+    {
+      "key": "TIE-DYE",
+      "value": "扎染炫彩"
+    },
+    {
+      "key": "CHEQUERED",
+      "value": "黑白方格旗"
+    },
+    {
+      "key": "FLAMES",
+      "value": "烈焰狂飙"
+    },
+    {
+      "key": "LEOPARD",
+      "value": "野性豹纹"
+    },
+    {
+      "key": "RAINBOW",
+      "value": "彩虹条纹"
+    },
+    {
+      "key": "BANANAS",
+      "value": "香蕉派对"
+    },
+    {
+      "key": "GOLD LAMÉ",
+      "value": "土豪金箔"
+    },
+    {
+      "key": "BLACK TIE AFFAIR",
+      "value": "黑领结晚宴"
+    },
+    {
+      "key": "DISCO THONG",
+      "value": "迪斯科闪片款"
+    },
+    {
+      "key": "THE TOURIST",
+      "value": "夏威夷游客"
+    },
+    {
+      "key": "TOOLED LEATHER",
+      "value": "雕花真皮"
+    },
+    {
+      "key": "CARBON",
+      "value": "碳纤维"
+    },
+    {
+      "key": "QUILTED LUXURY",
+      "value": "菱格奢华款"
+    },
+    {
+      "key": "SOLID GOLD",
+      "value": "纯金打造"
+    },
+    {
+      "key": "ANCHOR",
+      "value": "海员铁锚"
+    },
+    {
+      "key": "MOM",
+      "value": "妈咪我爱你"
+    },
+    {
+      "key": "ROSE",
+      "value": "带刺玫瑰"
+    },
+    {
+      "key": "LIGHTNING",
+      "value": "狂野闪电"
+    },
+    {
+      "key": "CHEQUERED FLAGS",
+      "value": "胜利格子旗"
+    },
+    {
+      "key": "TIGER",
+      "value": "猛虎下山"
+    },
+    {
+      "key": "TRIBAL FLAMES",
+      "value": "图腾烈焰"
+    },
+    {
+      "key": "WINGED SKULL",
+      "value": "飞翼骷髅"
+    },
+    {
+      "key": "50 LBS",
+      "value": "净重 50 磅"
+    },
+    {
+      "key": "EXIT ONLY",
+      "value": "单向出口"
+    },
+    {
+      "key": "WIDE LOAD",
+      "value": "超宽大件"
+    },
+    {
+      "key": "INSERT COIN",
+      "value": "请投币"
+    },
+    {
+      "key": "PRICELESS",
+      "value": "无价之宝"
+    },
+    {
+      "key": "YOU ARE HERE",
+      "value": "您在此处"
+    },
+    {
+      "key": "LOW BATTERY",
+      "value": "电量不足"
+    },
+    {
+      "key": "THIS SIDE UP",
+      "value": "此面朝上"
+    },
+    {
+      "key": "SLAP HERE",
+      "value": "拍打此处"
+    },
+    {
+      "key": "PFFT!",
+      "value": "噗！"
+    },
+    {
+      "key": "RAINBOW TOOT",
+      "value": "彩虹噗噗"
+    },
+    {
+      "key": "WIDE TURNS",
+      "value": "转弯注意宽体"
+    },
+    {
+      "key": "LOADING...",
+      "value": "加载中..."
+    },
+    {
+      "key": "TURBO SNAIL",
+      "value": "涡轮蜗牛"
+    },
+    {
+      "key": "X MARKS THE SPOT",
+      "value": "宝藏标记"
+    },
+    {
+      "key": "FORTUNE COOKIE",
+      "value": "幸运签饼"
+    },
+    {
+      "key": "IN CASE OF FIRE",
+      "value": "火警应急"
+    },
+    {
+      "key": "COOL DUCK",
+      "value": "酷炫小黄鸭"
+    },
+    {
+      "key": "FREE BIRD",
+      "value": "自由飞鸟"
+    },
+    {
+      "key": "FULL GAS",
+      "value": "满气警告"
+    },
+    {
+      "key": "LITTLE ANGEL",
+      "value": "小天使"
+    },
+    {
+      "key": "POM-POM TAIL",
+      "value": "毛球小尾巴"
+    },
+    {
+      "key": "ANTENNA BALL",
+      "value": "天线小球"
+    },
+    {
+      "key": "CHEQUERED FLAG",
+      "value": "冲线格子旗"
+    },
+    {
+      "key": "REAR WING",
+      "value": "竞速尾翼"
+    },
+    {
+      "key": "TINY CROWN",
+      "value": "迷你小皇冠"
+    },
+    {
+      "key": "ROCKET BOOSTERS",
+      "value": "双发火箭推进器"
+    },
+    {
+      "key": "THE GENTLEMAN'S TOP HAT",
+      "value": "绅士高礼帽"
+    },
+    {
+      "key": "ROYAL CROWN",
+      "value": "皇家王冠"
+    },
+    {
+      "key": "FEATHERED BOA",
+      "value": "名媛羽毛围巾"
+    },
+    {
+      "key": "MISS REAR UNIVERSE",
+      "value": "宇宙翘臀小姐绶带"
+    },
+    {
+      "key": "THE ARISTOCRAT",
+      "value": "贵族假发"
+    },
+    {
+      "key": "PEARL NECKLACE",
+      "value": "珍珠项链"
+    },
+    {
+      "key": "GRAND OPERA",
+      "value": "歌剧大披风"
+    },
+    {
+      "key": "GLORIOUS MULLET",
+      "value": "狂野鲻鱼头"
+    },
+    {
+      "key": "RAT TAIL",
+      "value": "细长鼠尾辫"
+    },
+    {
+      "key": "BEER HELMET",
+      "value": "饮料畅饮头盔"
+    },
+    {
+      "key": "FLUFFY DICE",
+      "value": "毛绒骰子"
+    },
+    {
+      "key": "DUCT-TAPE SPECIAL",
+      "value": "胶带土改尾翼"
+    },
+    {
+      "key": "PINK FLAMINGO",
+      "value": "粉色火烈鸟"
+    },
+    {
+      "key": "INFLATABLE POOL RING",
+      "value": "充气游泳圈"
+    },
+    {
+      "key": "LUCKY TUFT",
+      "value": "幸运粉毛簇"
+    },
+    {
+      "key": "LUCKY TUFT: LIME",
+      "value": "幸运荧光毛簇"
+    },
+    {
+      "key": "LUCKY TUFT: ELECTRIC",
+      "value": "幸运电光毛簇"
+    },
+    {
+      "key": "PARADE FLOAT",
+      "value": "嘉年华彩车"
+    },
+    {
+      "key": "NUMBER ONE FAN",
+      "value": "头号粉丝加油棒"
+    },
+    {
+      "key": "FOOTBALL SUPPORTER",
+      "value": "球迷应援围巾"
+    },
+    {
+      "key": "CEREMONIAL RIBBON",
+      "value": "荣誉勋章彩带"
+    },
+    {
+      "key": "MARCHING BAND",
+      "value": "仪仗队军帽"
+    },
+    {
+      "key": "CARNIVAL KING",
+      "value": "狂欢节羽冠"
+    },
+    {
+      "key": "COWBELL CHAMPION",
+      "value": "冠军大牛铃"
+    },
+    {
+      "key": "THE WATCHER",
+      "value": "凝视大眼珠"
+    },
+    {
+      "key": "RUBBER CHICKEN",
+      "value": "尖叫橡胶鸡"
+    },
+    {
+      "key": "COMB-OVER",
+      "value": "地中海救星发型"
+    },
+    {
+      "key": "TOILET SEAT HALO",
+      "value": "马桶圈圣光环"
+    },
+    {
+      "key": "PROPELLER BEANIE",
+      "value": "竹蜻蜓瓜皮帽"
+    },
+    {
+      "key": "GARDEN GNOME",
+      "value": "花园小矮人"
+    },
+    {
+      "key": "MOP HEAD",
+      "value": "拖把头"
+    },
+    {
+      "key": "WACKY WAVING MAN",
+      "value": "魔性摇摆充气人"
+    },
+    {
+      "key": "GOLDEN TOILET BRUSH",
+      "value": "黄金马桶刷"
+    },
+    {
+      "key": "DOUBLE-DECKER SPOILER",
+      "value": "双层超大尾翼"
+    },
+    {
+      "key": "SHARK FIN",
+      "value": "鲨鱼鳍"
+    },
+    {
+      "key": "RALLY LIGHT BAR",
+      "value": "拉力赛射灯组"
+    },
+    {
+      "key": "DRAG PARACHUTE",
+      "value": "直线加速减速伞"
+    },
+    {
+      "key": "MUDFLAPS",
+      "value": "大货车挡泥板"
+    },
+    {
+      "key": "RACING MOHAWK",
+      "value": "竞速莫西干头"
+    },
+    {
+      "key": "SPEEDOMETER",
+      "value": "复古迈速表"
+    },
+    {
+      "key": "WINDSOCK",
+      "value": "测风向彩袋"
+    },
+    {
+      "key": "TURBO INTAKES",
+      "value": "双涡轮进气口"
+    },
+    {
+      "key": "LAVA LAMP",
+      "value": "熔岩氛围灯"
+    },
+    {
+      "key": "DISCO INFERNO",
+      "value": "迪斯科灯球"
+    },
+    {
+      "key": "FLAMING MOHAWK",
+      "value": "烈焰莫西干"
+    },
+    {
+      "key": "UFO ABDUCTION",
+      "value": "UFO 绑架飞碟"
+    },
+    {
+      "key": "THUNDERBUTT",
+      "value": "雷电乌云"
+    },
+    {
+      "key": "GOLDEN THRONE",
+      "value": "黄金宝座"
+    },
+    {
+      "key": "THE PALM TREE",
+      "value": "热带棕榈树"
+    },
+    {
+      "key": "ARGENTINA",
+      "value": "阿根廷"
+    },
+    {
+      "key": "AUSTRIA",
+      "value": "奥地利"
+    },
+    {
+      "key": "AUSTRALIA",
+      "value": "澳大利亚"
+    },
+    {
+      "key": "BELGIUM",
+      "value": "比利时"
+    },
+    {
+      "key": "BRAZIL",
+      "value": "巴西"
+    },
+    {
+      "key": "CANADA",
+      "value": "加拿大"
+    },
+    {
+      "key": "SWITZERLAND",
+      "value": "瑞士"
+    },
+    {
+      "key": "CHILE",
+      "value": "智利"
+    },
+    {
+      "key": "CHINA",
+      "value": "中国"
+    },
+    {
+      "key": "COLOMBIA",
+      "value": "哥伦比亚"
+    },
+    {
+      "key": "CUBA",
+      "value": "古巴"
+    },
+    {
+      "key": "CZECHIA",
+      "value": "捷克"
+    },
+    {
+      "key": "GERMANY",
+      "value": "德国"
+    },
+    {
+      "key": "DENMARK",
+      "value": "丹麦"
+    },
+    {
+      "key": "SPAIN",
+      "value": "西班牙"
+    },
+    {
+      "key": "EUROPE",
+      "value": "欧洲"
+    },
+    {
+      "key": "FINLAND",
+      "value": "芬兰"
+    },
+    {
+      "key": "FRANCE",
+      "value": "法国"
+    },
+    {
+      "key": "UNITED KINGDOM",
+      "value": "英国"
+    },
+    {
+      "key": "ENGLAND",
+      "value": "英格兰"
+    },
+    {
+      "key": "SCOTLAND",
+      "value": "苏格兰"
+    },
+    {
+      "key": "WALES",
+      "value": "威尔士"
+    },
+    {
+      "key": "GHANA",
+      "value": "加纳"
+    },
+    {
+      "key": "GREECE",
+      "value": "希腊"
+    },
+    {
+      "key": "CROATIA",
+      "value": "克罗地亚"
+    },
+    {
+      "key": "INDONESIA",
+      "value": "印度尼西亚"
+    },
+    {
+      "key": "IRELAND",
+      "value": "爱尔兰"
+    },
+    {
+      "key": "ICELAND",
+      "value": "冰岛"
+    },
+    {
+      "key": "ITALY",
+      "value": "意大利"
+    },
+    {
+      "key": "JAMAICA",
+      "value": "牙买加"
+    },
+    {
+      "key": "JAPAN",
+      "value": "日本"
+    },
+    {
+      "key": "KENYA",
+      "value": "肯尼亚"
+    },
+    {
+      "key": "SOUTH KOREA",
+      "value": "韩国"
+    },
+    {
+      "key": "MEXICO",
+      "value": "墨西哥"
+    },
+    {
+      "key": "NIGERIA",
+      "value": "尼日利亚"
+    },
+    {
+      "key": "NETHERLANDS",
+      "value": "荷兰"
+    },
+    {
+      "key": "NORWAY",
+      "value": "挪威"
+    },
+    {
+      "key": "NEW ZEALAND",
+      "value": "新西兰"
+    },
+    {
+      "key": "PERU",
+      "value": "秘鲁"
+    },
+    {
+      "key": "PHILIPPINES",
+      "value": "菲律宾"
+    },
+    {
+      "key": "JOLLY ROGER",
+      "value": "海盗旗"
+    },
+    {
+      "key": "POLAND",
+      "value": "波兰"
+    },
+    {
+      "key": "PORTUGAL",
+      "value": "葡萄牙"
+    },
+    {
+      "key": "RUSSIA",
+      "value": "俄罗斯"
+    },
+    {
+      "key": "SWEDEN",
+      "value": "瑞典"
+    },
+    {
+      "key": "THAILAND",
+      "value": "泰国"
+    },
+    {
+      "key": "UKRAINE",
+      "value": "乌克兰"
+    },
+    {
+      "key": "UNITED STATES",
+      "value": "美国"
+    },
+    {
+      "key": "URUGUAY",
+      "value": "乌拉圭"
+    },
+    {
+      "key": "VIETNAM",
+      "value": "越南"
+    },
+    {
+      "key": "SOUTH AFRICA",
+      "value": "南非"
+    },
+    {
+      "key": "ACHIEVEMENT UNLOCKED",
+      "value": "成就解锁！"
+    },
+    {
+      "key": "Chequered Cheeks",
+      "value": "初战告捷"
+    },
+    {
+      "key": "Finish a race.",
+      "value": "完成任意一场比赛。"
+    },
+    {
+      "key": "Cheek of the Week",
+      "value": "本周最靓的臀"
+    },
+    {
+      "key": "Win a race.",
+      "value": "赢得任意一场比赛冠军。"
+    },
+    {
+      "key": "Podium Regular",
+      "value": "领奖台常客"
+    },
+    {
+      "key": "Finish on the podium 10 times.",
+      "value": "登上领奖台 10 次。"
+    },
+    {
+      "key": "Grand Tour de Derrière",
+      "value": "环游翘臀大满贯"
+    },
+    {
+      "key": "Win at all six venues.",
+      "value": "在全部六条赛道夺冠。"
+    },
+    {
+      "key": "Cheek Cup Champion",
+      "value": "翘臀杯总冠军"
+    },
+    {
+      "key": "Win the Cheek Cup.",
+      "value": "赢得翘臀杯。"
+    },
+    {
+      "key": "Gas Cup Champion",
+      "value": "喷气杯总冠军"
+    },
+    {
+      "key": "Win the Gas Cup.",
+      "value": "赢得喷气杯。"
+    },
+    {
+      "key": "Golden Bottom",
+      "value": "黄金总冠军"
+    },
+    {
+      "key": "Win the Golden Cup.",
+      "value": "赢得黄金杯。"
+    },
+    {
+      "key": "No Mercy",
+      "value": "毫无仁慈"
+    },
+    {
+      "key": "Win any cup on STEEL.",
+      "value": "在硬核级难度下赢得任意杯赛。"
+    },
+    {
+      "key": "Gold Standard",
+      "value": "金牌标准"
+    },
+    {
+      "key": "Earn a gold medal in Time Trial.",
+      "value": "在计时赛赢得一枚金牌。"
+    },
+    {
+      "key": "Solid Gold Buns",
+      "value": "真金不怕火炼"
+    },
+    {
+      "key": "Earn gold in Time Trial at all six venues.",
+      "value": "在全部六条赛道的计时赛拿下金牌。"
+    },
+    {
+      "key": "Spring-Loaded",
+      "value": "弹射起步"
+    },
+    {
+      "key": "Nail a perfect start.",
+      "value": "达成一次完美起步。"
+    },
+    {
+      "key": "The Percussionist",
+      "value": "节奏大师"
+    },
+    {
+      "key": "Slap the cheeks 1000 times in races.",
+      "value": "在比赛中累计拍拍 1000 次。"
+    },
+    {
+      "key": "End of Days",
+      "value": "终极一喷"
+    },
+    {
+      "key": "Unleash an Apocalyptic fart.",
+      "value": "释放一次灭世大喷射。"
+    },
+    {
+      "key": "Weather System",
+      "value": "移动气象台"
+    },
+    {
+      "key": "Unleash 25 Apocalyptic farts.",
+      "value": "累计释放 25 次灭世大喷射。"
+    },
+    {
+      "key": "Sharpshooter",
+      "value": "百发百中"
+    },
+    {
+      "key": "Land 50 item hits.",
+      "value": "使用道具命中对手 50 次。"
+    },
+    {
+      "key": "Plunged",
+      "value": "高空钓起"
+    },
+    {
+      "key": "Get fished out by the Plunger Drone.",
+      "value": "被搋子救援无人机捞回赛道。"
+    },
+    {
+      "key": "Air Time",
+      "value": "滞空达人"
+    },
+    {
+      "key": "Land 25 tricks.",
+      "value": "成功落地完成 25 次空中特技。"
+    },
+    {
+      "key": "Iron Glutes",
+      "value": "铁臀百公里"
+    },
+    {
+      "key": "Gallop 100 km.",
+      "value": "累计狂奔 100 公里。"
+    },
+    {
+      "key": "Loaded",
+      "value": "盆满钵满"
+    },
+    {
+      "key": "Earn 10,000 Cheek Coins.",
+      "value": "累计赚取 10,000 臀币。"
+    },
+    {
+      "key": "Retail Therapy",
+      "value": "剁手快乐"
+    },
+    {
+      "key": "Buy a cosmetic.",
+      "value": "购买任意一件装扮道具。"
+    },
+    {
+      "key": "Spa Day",
+      "value": "豪华水疗日"
+    },
+    {
+      "key": "Give a butt the full spa treatment in the FULL SERVICE BAY.",
+      "value": "在翘臀精洗车间完成一次全套水疗护理。"
+    },
+    {
+      "key": "Squeaky Clean",
+      "value": "锃光瓦亮"
+    },
+    {
+      "key": "Scrub a filthy butt spotless.",
+      "value": "把脏兮兮的车手彻底刷洗干净。"
+    },
+    {
+      "key": "Drum Solo",
+      "value": "鼓手独奏"
+    },
+    {
+      "key": "Slap eight times on the beat in the FULL SERVICE BAY.",
+      "value": "在翘臀精洗车间踩准节拍连拍 8 下。"
+    },
+    {
+      "key": "Standing Ovation",
+      "value": "热烈鼓掌"
+    },
+    {
+      "key": "Get a round of applause from a very happy butt.",
+      "value": "让心情极佳的翘臀为你鼓掌欢呼。"
+    },
+    {
+      "key": "Grease Monkey",
+      "value": "逆向保养"
+    },
+    {
+      "key": "Oil a butt before washing it.",
+      "value": "在清洗之前先涂抹精油。"
+    },
+    {
+      "key": "Showroom Fresh",
+      "value": "展厅级出厂"
+    },
+    {
+      "key": "Race in SHOWROOM FRESH condition.",
+      "value": "以「展厅级焕新」状态参加比赛。"
+    },
+    {
+      "key": "Going Commando",
+      "value": "真空上阵"
+    },
+    {
+      "key": "Win a race with no underwear.",
+      "value": "不穿内裤赢下一场比赛。"
+    },
+    {
+      "key": "Butts of All Sizes",
+      "value": "全员出动"
+    },
+    {
+      "key": "Finish a race with every racer.",
+      "value": "使用每一位车手完成至少一场比赛。"
+    },
+    {
+      "key": "Couch Cheeks",
+      "value": "沙发欢乐局"
+    },
+    {
+      "key": "Finish a split-screen race.",
+      "value": "完成一场本地分屏比赛。"
+    },
+    {
+      "key": "Friendly Fire",
+      "value": "友尽赛场"
+    },
+    {
+      "key": "Win an online race against a friend.",
+      "value": "在联机比赛中击败好友夺冠。"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# 构建产物与打包输出
+dist/
+mod/out/
+installer/out/
+tools/extracted/
+
+# 第三方加载器缓存（构建时由 tools/fetch_bepinex.ps1 自动下载）
+vendor/
+
+# 编译产生的二进制与调试文件
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.zip
+*.log
+
+# IDE 与系统临时文件
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+__pycache__/
+*.pyc
