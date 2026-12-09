@@ -8,7 +8,7 @@ Buttracers 多语言本地化 Mod 一键统一构建脚本（支持测试包 dev
 param(
     [ValidateSet("dev", "release")]
     [string]$Mode = "dev",
-    [string]$Version = "1.1.0",
+    [string]$Version = "1.1.1",
     [string]$GameDir = "",
     [switch]$Deploy
 )

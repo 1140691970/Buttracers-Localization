@@ -18,7 +18,7 @@ namespace ButtracersLocalization
     {
         public const string PluginGuid = "com.kk.buttracers.localization";
         public const string PluginName = "Buttracers Localization";
-        public const string PluginVersion = "1.1.0";
+        public const string PluginVersion = "1.1.1";
 
         public static Plugin Instance;
         public static ManualLogSource LogSource;

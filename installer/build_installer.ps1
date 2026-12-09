@@ -6,7 +6,7 @@
 param(
     [ValidateSet("dev", "release")]
     [string]$Mode = "release",
-    [string]$Version = "1.1.0",
+    [string]$Version = "1.1.1",
     [string]$OutExe = ""
 )
 
@@ -32,6 +32,14 @@ New-Item -ItemType Directory -Force -Path $stageDir | Out-Null
 # 组装内嵌资源包（BepInEx 5 x64 + 多语言插件 + languages/*.json）
 Copy-Item -Recurse -Force (Join-Path $bepDir "*") $stageDir
 Get-ChildItem -Path $stageDir -Filter "*.xml" -Recurse -File | Remove-Item -Force
+
+# 关键修复：Steam 启动环境可能会携带 DOORSTOP_DISABLE，强制忽略该环境变量以确保 Steam 启动时正常注入 BepInEx
+$doorstopIni = Join-Path $stageDir "doorstop_config.ini"
+if (Test-Path $doorstopIni) {
+    $iniText = Get-Content $doorstopIni -Raw
+    $iniText = $iniText -replace "ignore_disable_switch\s*=\s*false", "ignore_disable_switch = true"
+    Set-Content -Path $doorstopIni -Value $iniText -Encoding UTF8
+}
 
 $pluginStage = Join-Path $stageDir "BepInEx\plugins\ButtracersLocalization"
 $langStage = Join-Path $pluginStage "languages"

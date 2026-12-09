@@ -21,7 +21,7 @@ namespace ButtracersInstaller
 
     internal static class ModManager
     {
-        public const string ModVersion = "1.1.0";
+        public const string ModVersion = "1.1.1";
         public const string RepoUrl = "https://github.com/1140691970/Buttracers-Localization";
         private const string PayloadResourceName = "ButtracersInstaller.payload.zip";
 
